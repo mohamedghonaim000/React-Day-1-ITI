@@ -1,0 +1,12 @@
+.note{
+    text-align: center;
+    margin-top: 20px;
+}
+.note p {
+    color: grey;
+    margin-bottom: 15px;
+}
+.note h2 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}

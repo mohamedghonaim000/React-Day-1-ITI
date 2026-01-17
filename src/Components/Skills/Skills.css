@@ -1,0 +1,72 @@
+.skills .container .content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+
+.skills .container .content .section {
+    flex: 1 1 300px;
+}
+
+.skills .container .content h3 {
+    color: #444;
+    padding-bottom: 20px;
+    font-size: 18px;
+}
+
+.skills .container .content .section p {
+    color: #777;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.skill-bar {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.progress {
+    background-color: #eee;
+    height: 4px;
+    margin-top: 8px;
+}
+
+.fill {
+    background-color: #333;
+    height: 100%;
+}
+
+.fill-60 {
+     width: 60%;
+}
+.fill-40 {
+     width: 40%;
+}
+.fill-80 { 
+    width: 80%; 
+}
+
+.circle-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.circle {
+    margin-left: 20px;
+    width: 80px;
+    height: 80px;
+    border: 5px solid #eee;
+    border-top: 5px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-weight: bold;
+}
+
+
